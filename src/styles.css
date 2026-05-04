@@ -1,0 +1,85 @@
+.evoc-explorer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--evoc-fg, #0f172a);
+  background: var(--evoc-bg, #f8fafc);
+  border: 1px solid var(--evoc-border, #cbd5e1);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.evoc-explorer-header,
+.evoc-explorer-body,
+.evoc-layer-bands,
+.evoc-layer-list {
+  display: flex;
+  gap: 12px;
+}
+
+.evoc-explorer-header {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.evoc-title {
+  font-weight: 600;
+}
+
+.evoc-subtitle {
+  color: var(--evoc-muted, #475569);
+  font-size: 12px;
+}
+
+.evoc-clear,
+.evoc-band {
+  border: 1px solid var(--evoc-border, #cbd5e1);
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.evoc-layer-column {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.evoc-layer-list {
+  flex-direction: column;
+  min-height: 220px;
+}
+
+.evoc-band {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  min-height: 40px;
+}
+
+.evoc-band.is-selected,
+.evoc-treemap rect.is-selected {
+  border-color: var(--evoc-accent, #2563eb);
+  outline: 2px solid var(--evoc-accent, #2563eb);
+}
+
+.evoc-treemap {
+  width: 100%;
+  min-height: 280px;
+  flex: 2 1 0;
+}
+
+.evoc-treemap rect {
+  fill: var(--evoc-node, #bfdbfe);
+  stroke: white;
+  cursor: pointer;
+}
+
+.evoc-treemap text {
+  fill: var(--evoc-fg, #0f172a);
+  font-size: 3px;
+  pointer-events: none;
+}
